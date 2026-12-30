@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOARDGAMES 1000</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">BOARD<span>GAMES</span></div>
+  <p>LE GUIDE ULTIME DES JEUX DE SOCIÉTÉ</p>
+  <nav>
+    <a href="#catalogue">Catalogue</a>
+    <a href="#categories">Catégories</a>
+    <a href="#favoris">Favoris</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="tag">ÉDITION 2026</span>
+    <h1>LE MONDE DU<br><span>JEU DE SOCIÉTÉ.</span></h1>
+    <p>Découvre les règles, les mécaniques et les caractéristiques de tes jeux préférés.</p>
+    <a class="main-button" href="#catalogue">Explorer le catalogue →</a>
+  </div>
+</section>
+
+<main>
+  <section id="catalogue">
+    <div class="section-heading">
+      <div>
+        <span class="tag">EXPLORATION</span>
+        <h2>Catalogue des jeux</h2>
+      </div>
+      <span id="counter">0 jeux</span>
+    </div>
+
+    <input id="search" type="search"
+      placeholder="🔎 Rechercher un jeu...">
+
+    <div class="filters" id="categories">
+      <button class="filter active" data-category="Tous">Tous</button>
+      <button class="filter" data-category="Stratégie">Stratégie</button>
+      <button class="filter" data-category="Famille">Famille</button>
+      <button class="filter" data-category="Cartes">Cartes</button>
+      <button class="filter" data-category="Ambiance">Ambiance</button>
+      <button class="filter" data-category="Réflexion">Réflexion</button>
+    </div>
+
+    <div id="games" class="games-grid"></div>
+  </section>
+
+  <section id="favoris">
+    <h2>♥ Mes favoris</h2>
+    <div id="favorites" class="games-grid"></div>
+  </section>
+</main>
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <button id="close" class="close">✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="logo">BOARD<span>GAMES</span></div>
+  <p>Le guide des passionnés de jeux de société.</p>
+  <p>© 2026 BOARDGAMES 1000</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
